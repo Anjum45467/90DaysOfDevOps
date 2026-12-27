@@ -12,3 +12,18 @@ Today’s goal is to set the foundation for your DevOps journey:
 
 
  2.Why you are starting learning DevOps & Cloud?
+ + Genuinely i know basics of Devops but i feel its not taking me any where in life i'm feeling like stuck knowing something deeper makes huge difference rather then knowing something **OPER OPER SE** bus pata hai not like that i should be master in this skill jese ke jenkins, Github actions and shell scripting and python me mujhe master kar lena hai and future me i need to earn in lakhs that's the case i want to learn Devops and cloud in deeper way .
+
+3.Where do you want to reach?
++ Genuinely i wan to work more 10 years more into technical stuff and take good position where in that i m the only person who knows everthing like that i want to become
++ offcourse need more package i need to earn in lakhs .
+
+4.How you will stay consistent every single day?
++ see this course i have took last year January 2026 initial year but i didn't got serious **JESE CHALRAHA HAI CHALNE DO** but now at this point there are lot more going around through tech its drastically changing every single day **BUS HATH PE HATH DHARE REHNE SE KUCH NAHI HONE WALA** so i decided jese bhi time milega everday at night after office work or on weekends for 2 hours **JISKI WAJA SE mai HAR ROZ KUCH ALAG SIKH RAHI HU LEARN KAR RAHI HU** so like that so i coming days i will be more serious and try to give at least 1 hour for every single day to complete this TRAIN WITH SHUBHAM course .
++ everyday 1 hr after office
++ weekend each day 2.5 hr
++ total 5 hrs + 5 hrs = 10 hrs a week
+---
+## Guidelines
+
+
