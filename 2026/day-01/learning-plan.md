@@ -24,6 +24,24 @@ Today’s goal is to set the foundation for your DevOps journey:
 + weekend each day 2.5 hr
 + total 5 hrs + 5 hrs = 10 hrs a week
 ---
-## Guidelines
+## GOAL 
+---
+1.current level : Beginner 
+2.Define 3 clear goals for the next 90 days:
++ i want to becoming this person after completing this cource
++A Devops Engineer who knows how to solve problem
++A person who knows who to talk technically when issue came 
++A person who can debug issues and give solution
++ i rush a lot so have to stop doing that
++ i want to practice each day so in long run i will no more say **MUJHE YAAD NAHI HAI MENE YE PADHA THA PEHLE**.
+3.Define 3 core DevOps skills you want to build:
++LINUX
++GITHUB ACTIONS
++JENKINS
++CICD PROCESS
++DOCKER
++KUBERNETES DEPloyments
++AWS CLOUD FULLY
+
 
 
