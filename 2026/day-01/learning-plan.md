@@ -37,13 +37,13 @@ Today’s goal is to set the foundation for your DevOps journey:
 + i want to practice each day so in long run i will no more say **MUJHE YAAD NAHI HAI MENE YE PADHA THA PEHLE**.
   
 3.Define 3 core DevOps skills you want to build 
-+LINUX
-+GITHUB ACTIONS
-+JENKINS
-+CICD PROCESS
-+DOCKER
-+KUBERNETES DEPloyments
-+AWS CLOUD FULLY
++ Linux
++ GITHUB ACTIONS
++ JENKINS
++ CICD PROCESS
++ DOCKER
++ KUBERNETES DEPloyments
++ AWS CLOUD FULLY
 
 
 
