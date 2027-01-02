@@ -20,6 +20,6 @@ Today’s goal is to build your Linux command confidence:
 - wc file.txt
 - head --- will list initail lines of the files
 - tail - will list last lines of the files
-- echo
+- echo : it will display stuff on terminal 
 - cmd > file (out put aayega ye file me ) isko redirect bolte hai
-- cmd > /dev/null
+- /dev/null
